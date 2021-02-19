@@ -9,6 +9,8 @@
 * Una base de datos es una colección coherente de datos con algún significado.
 * La base es diseñada, construida y rellenada con datos para algún propósito especifico.
 * Queries -> Software to process queries -> software to access data ->...
-* Características: Self-descrinbing - Multiple vistas de los datos - Permitir compartir - procesar múltiples transacciones al mismo tiempo y aislamiento entre programas, datos y abstracción de datos.
+* Características: Self-descrinbing(Metadata) - Multiple vistas de los datos - Permitir compartir - procesar múltiples transacciones al mismo tiempo y aislamiento entre programas, datos y abstracción de datos.
+* Actors: DBA-Database administrator , Database designers, End Users (se dividen) -> Casual End Users, Parametric End Users, Sophisticated End Users y Standalone users.
+
 
 
