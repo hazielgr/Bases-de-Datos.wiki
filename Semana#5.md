@@ -16,7 +16,8 @@
     Restricciones explicitas o basadas en el esquema: restricciones que son definidas en la creacion del esquema y a traves del lenguaje DDL. Existen diferentes tipos:
       * Domain constrains : especifica el valor que cada atributo puede tener a partir del dominio
       * Restricciones de llave y restricciones en valores nulos: todos los elementos de un set se diferencian en algo. No existen 2 tuplas completamente iguales. Sk (superKey) especifica una restriccion que no permite duplicados. Toda relacion debe tener al menos un superKey. Tambien existe unicamente key el cual es un conjunto del superkey por lo tanto tambien garantiza que no hay duplicado pero se diferencia en que en el key ya no se pueden eliminar atributos (si se quita ya no se puede cumplir con la restriccion de no duplicados es decir un minimal superkey).
-      * Restricciones de integridad, integridad referencial y llaves foraneas: mantienen una restriccion entre relaciones entre 2 tuplas para mantener consistencia. No duplicados
+      * Restricciones de integridad: No permiten valores Null en key 
+      * Integridad referencial y llaves foraneas: mantienen una restriccion entre relaciones entre 2 tuplas para mantener consistencia. No duplicados
 * Al primary key no se le permiten nulos para que no existan duplicados.
 
 
