@@ -1,5 +1,5 @@
 **Materia Martes 23/3/2021 y Jueves 25/3/2021**
-* Algebra Relacional: operaciones basicas del modelo relacional, peticiones de recuperacion de datos mediante expresiones de algebra relacional. El resultado de una petición es una nueva relacion. Una secuencia de operaciones relaciones se conoce como expresion de algebra relacional.
+* Algebra Relacional: operaciones basicas del modelo relacional, peticiones de recuperacion de datos mediante expresiones de algebra relacional. El resultado de una petición es una nueva relacion. Una secuencia de operaciones relaciones se conoce como expresion de algebra relacional. Se usan para CONSULTAR.
 * Los operadores se pueden dividir en 2 grupos: Op que pertenecen a la teoria matematica de conjunto y Op especificas del modelo relacional.
 * Operaciones que pertenecen a la teoria matematica de conjuntos:
    * UNION: Genera 1 unión de 2 relaciones compatibles (se eliminan duplicados). Genera una relacion que incluye todas las tuplas de ambas tablas, pero sin repeticion.
